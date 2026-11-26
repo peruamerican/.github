@@ -16,9 +16,13 @@ Sin autoría de herramientas ni enlaces de sesión en el título, el cuerpo ni l
 - Qué cambia para el negocio en una frase.
 - Qué NO cambia (compatibilidad): consumidores, topics, contratos públicos que siguen igual.
 
-## Commits (uno por concern, en orden)
+## Commits
 
-- `hash` tipo(ámbito): asunto → qué historia cubre
+Reglas: un PR por servicio y release; cada commit pertenece a UNA sola historia (o subtarea) y la lleva al inicio del
+asunto; una historia tiene pocos commits, por concern (migración, código, pruebas, infra), tres a cinco como máximo.
+Formato: `[CORE-nn] tipo(ámbito): descripción técnica`.
+
+- `hash` [CORE-nn] tipo(ámbito): asunto
 
 ## Base de datos y mensajería
 
@@ -45,7 +49,7 @@ Sin autoría de herramientas ni enlaces de sesión en el título, el cuerpo ni l
 
 ## Lista de verificación
 
-- [ ] El título lleva la clave de Jira y los commits que cierran una historia la mencionan.
+- [ ] El título lleva la clave de Jira y cada commit lleva la de su historia o subtarea al inicio del asunto.
 - [ ] CHANGELOG, README y `.codex/SYNC_LOG.md` del repo al día con la versión del spec.
 - [ ] Sin secretos, sin valores de `.env`, sin datos personales en el PR ni en los tests.
 - [ ] Sin autoría de herramientas ni enlaces de sesión en commits y PR.
